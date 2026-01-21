@@ -1,0 +1,13 @@
+[project]
+name = "dependency_injector"
+version = "0.1.0"
+description = "Universal package installation mechanism for VLMHyperBench"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["uv>=0.9.26"]
+build-backend = "uv.build"
